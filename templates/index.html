@@ -1,0 +1,22 @@
+
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Список сотрудников</title>
+</head>
+<body>
+<h1>Сотрудники</h1>
+
+
+<ul>
+{% for employee in employees %}
+<li>
+{{ employee.first_name }} {{ employee.last_name }} —
+{{ employee.position }}, зарплата: {{ employee.salary }}
+</li>
+{% empty %}
+<li>Сотрудников пока нет</li>
+{% endfor %}
+</ul>
+</body>
+</html>
